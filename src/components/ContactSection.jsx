@@ -30,7 +30,7 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+    <section id="contact" className="min-h-screen mx-auto max-w-7xl px-6 py-20 lg:px-8 flex flex-col justify-center">
       <SectionTitle subtitle="Contact" title="Let's build something together" />
       <div className="grid gap-8 lg:grid-cols-[0.95fr,1.05fr]">
 

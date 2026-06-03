@@ -4,7 +4,7 @@ import { pyramidRows } from '../data/skills';
 
 export default function SkillsSection() {
   return (
-    <section id="skills" className="mx-auto max-w-4xl px-6 py-20 lg:px-8">
+    <section id="skills" className="min-h-screen mx-auto max-w-4xl px-6 py-20 lg:px-8 flex flex-col justify-center">
       <SectionTitle subtitle="Skills" title="Technical Proficiency" />
 
       <div className="flex flex-col items-center gap-4 mt-10">

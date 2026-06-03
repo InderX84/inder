@@ -63,7 +63,7 @@ export default function CertificatesSection() {
   const toggle = (id) => setOpenId((prev) => (prev === id ? null : id));
 
   return (
-    <section id="certificates" className="mx-auto max-w-4xl px-6 py-20 lg:px-8">
+    <section id="certificates" className="min-h-screen mx-auto max-w-4xl px-6 py-20 lg:px-8 flex flex-col justify-center">
       <SectionTitle subtitle="Certificates" title="Courses & Certifications" />
 
       <div className="mt-10 space-y-3">

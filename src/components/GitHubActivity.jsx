@@ -22,7 +22,7 @@ export default function GitHubActivity() {
   const maxCount = Math.max(...languageUsage.map(([, v]) => v), 1);
 
   return (
-    <section id="github" className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+    <section id="github" className="min-h-screen mx-auto max-w-7xl px-6 py-20 lg:px-8 flex flex-col justify-center">
       <SectionTitle subtitle="GitHub" title="Activity & Insights" />
 
       <div className="space-y-8">

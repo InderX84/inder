@@ -106,7 +106,7 @@ function ResumeModal({ onClose }) {
 export default function About() {
   const [showResume, setShowResume] = useState(false);
   return (
-    <section id="about" className="mx-auto max-w-7xl px-6 py-24 lg:px-8">
+    <section id="about" className="min-h-screen mx-auto max-w-7xl px-6 py-24 lg:px-8 flex flex-col justify-center">
       <SectionTitle subtitle="About" title="Who I Am" />
 
       <div className="mt-12 grid gap-10 lg:grid-cols-2 lg:items-start">

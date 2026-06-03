@@ -106,7 +106,7 @@ export default function ProjectsSection() {
   };
 
   return (
-    <section id="projects" className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+    <section id="projects" className="min-h-screen mx-auto max-w-7xl px-6 py-20 lg:px-8 flex flex-col justify-center">
       <SectionTitle subtitle="Projects" title="Explore my GitHub work" />
       <FeaturedRepo repo={mostStarred} />
       <div className="glass-card rounded-[2rem] border-white/10 p-6 shadow-xl">

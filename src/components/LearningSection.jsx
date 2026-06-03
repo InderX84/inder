@@ -4,7 +4,7 @@ import { learningItems } from '../data/learning';
 
 export default function LearningSection() {
   return (
-    <section id="learning" className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+    <section id="learning" className="min-h-screen mx-auto max-w-7xl px-6 py-20 lg:px-8 flex flex-col justify-center">
       <SectionTitle subtitle="Learning" title="What I'm Currently Exploring" />
       <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
         {learningItems.map((item, index) => (

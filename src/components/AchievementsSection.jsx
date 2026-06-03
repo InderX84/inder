@@ -18,7 +18,7 @@ export default function AchievementsSection() {
     : learningItems.map((l) => ({ title: l.title, desc: l.desc, emoji: '📚' }));
 
   return (
-    <section id="achievements" className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+    <section id="achievements" className="min-h-screen mx-auto max-w-7xl px-6 py-20 lg:px-8 flex flex-col justify-center">
       <SectionTitle subtitle="Growth" title="Achievements & Learning" />
 
       {/* tabs */}

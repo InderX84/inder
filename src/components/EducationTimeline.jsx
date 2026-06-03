@@ -7,7 +7,7 @@ export default function EducationTimeline() {
   const [expanded, setExpanded] = useState(null);
 
   return (
-    <section id="education" className="mx-auto max-w-7xl px-6 py-20 lg:px-8">
+    <section id="education" className="min-h-screen mx-auto max-w-7xl px-6 py-20 lg:px-8 flex flex-col justify-center">
       <SectionTitle subtitle="Education" title="Academic Timeline" />
 
       <div className="relative">
