@@ -1,65 +1,57 @@
-import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
-import { FiGithub, FiLinkedin, FiMail, FiInstagram, FiEye } from 'react-icons/fi';
+import { FiGithub, FiLinkedin, FiMail, FiInstagram } from 'react-icons/fi';
 import { FaSnapchatGhost } from 'react-icons/fa';
 import { socials } from '../data/socials';
 
 const socialIcons = {
-  Email: <FiMail />,
-  LinkedIn: <FiLinkedin />,
-  GitHub: <FiGithub />,
-  Instagram: <FiInstagram />,
-  Snapchat: <FaSnapchatGhost />,
+  Email:     <FiMail size={17} />,
+  LinkedIn:  <FiLinkedin size={17} />,
+  GitHub:    <FiGithub size={17} />,
+  Instagram: <FiInstagram size={17} />,
+  Snapchat:  <FaSnapchatGhost size={17} />,
 };
 
-function useVisitorCount() {
-  const [count, setCount] = useState(null);
-
-  useEffect(() => {
-    fetch('https://api.countapi.xyz/hit/narinder-portfolio/visits')
-      .then((res) => res.json())
-      .then((data) => setCount(data.value))
-      .catch(() => {});
-  }, []);
-
-  return count;
-}
-
 export default function Footer() {
-  const count = useVisitorCount();
-
   return (
     <motion.footer
-      initial={{ opacity: 0, y: 24 }}
+      initial={{ opacity: 0, y: 16 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.3 }}
       transition={{ duration: 0.6 }}
-      className="border-t border-white/10 bg-slate-950/80 py-12"
+      className="border-t border-white/5 bg-slate-950/80 py-10"
     >
-      <div className="mx-auto flex max-w-7xl flex-col gap-6 px-6 text-slate-400 sm:flex-row sm:items-center sm:justify-between lg:px-8">
-        <div className="flex flex-col gap-1">
-          <p>Designed & Developed by Narinder Singh</p>
-          {count !== null && (
-            <p className="flex items-center gap-1.5 text-xs text-slate-500">
-              <FiEye size={12} />
-              {count.toLocaleString()} visitors
-            </p>
-          )}
-        </div>
-        <div className="flex flex-wrap items-center gap-4 text-slate-300">
-          {socials.map((link) => (
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col items-center gap-6">
+
+        {/* name */}
+        <a href="#home" className="text-sm font-semibold tracking-[0.25em] text-sky-300/80 hover:text-sky-300 transition">
+          NARINDER SINGH
+        </a>
+
+        {/* social icons */}
+        <div className="flex items-center gap-5">
+          {socials.map((s) => (
             <motion.a
-              key={link.label}
-              href={link.href}
-              target={link.href.startsWith('mailto') ? undefined : '_blank'}
+              key={s.label}
+              href={s.href}
+              target={s.href.startsWith('mailto') ? undefined : '_blank'}
               rel="noreferrer"
-              whileHover={{ y: -3, color: '#7dd3fc' }}
-              className="inline-flex items-center gap-2"
+              whileHover={{ y: -3, scale: 1.15 }}
+              className="text-slate-500 transition hover:text-sky-300"
+              aria-label={s.label}
             >
-              {socialIcons[link.label]} {link.label}
+              {socialIcons[s.label]}
             </motion.a>
           ))}
         </div>
+
+        {/* divider */}
+        <div className="w-16 h-px bg-gradient-to-r from-transparent via-white/15 to-transparent" />
+
+        {/* copyright */}
+        <p className="text-xs text-slate-600 tracking-wide">
+          © {new Date().getFullYear()} · Designed & built by Narinder Singh
+        </p>
+
       </div>
     </motion.footer>
   );

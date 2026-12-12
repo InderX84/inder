@@ -106,23 +106,23 @@ export default function ProjectsSection() {
   };
 
   return (
-    <section id="projects" className="min-h-screen mx-auto max-w-7xl px-6 py-20 lg:px-8 flex flex-col justify-center">
+    <section id="projects" className="min-h-screen mx-auto max-w-7xl px-4 sm:px-6 py-20 lg:px-8 flex flex-col justify-center">
       <SectionTitle subtitle="Projects" title="Explore my GitHub work" />
       <FeaturedRepo repo={mostStarred} />
       <div className="glass-card rounded-[2rem] border-white/10 p-6 shadow-xl">
-        <div className="grid gap-4 lg:grid-cols-[1.5fr,1fr]">
+        <div className="flex flex-col gap-3 sm:grid sm:grid-cols-2 lg:grid-cols-[1.5fr,1fr]">
           <input
             type="search"
             value={search}
             onChange={(e) => handleSearch(e.target.value)}
             placeholder="Search projects"
-            className="rounded-3xl border border-white/10 bg-slate-950/80 px-5 py-4 text-slate-100 outline-none transition focus:border-sky-400/60"
+            className="rounded-2xl border border-white/10 bg-slate-950/80 px-4 py-3 text-slate-100 outline-none transition focus:border-sky-400/60 w-full sm:col-span-2 lg:col-span-1"
           />
-          <div className="grid gap-4 sm:grid-cols-2">
+          <div className="grid grid-cols-2 gap-3">
             <select
               value={language}
               onChange={(e) => handleLanguage(e.target.value)}
-              className="rounded-3xl border border-white/10 bg-slate-950/80 px-5 py-4 text-slate-100 outline-none transition focus:border-sky-400/60"
+              className="rounded-2xl border border-white/10 bg-slate-950/80 px-4 py-3 text-slate-100 outline-none transition focus:border-sky-400/60 w-full"
             >
               {languageOptions.map((lang) => (
                 <option key={lang} value={lang} className="bg-slate-950 text-slate-100">
@@ -133,7 +133,7 @@ export default function ProjectsSection() {
             <select
               value={sort}
               onChange={(e) => handleSort(e.target.value)}
-              className="rounded-3xl border border-white/10 bg-slate-950/80 px-5 py-4 text-slate-100 outline-none transition focus:border-sky-400/60"
+              className="rounded-2xl border border-white/10 bg-slate-950/80 px-4 py-3 text-slate-100 outline-none transition focus:border-sky-400/60 w-full"
             >
               {sortOptions.map((option) => (
                 <option key={option.value} value={option.value} className="bg-slate-950 text-slate-100">

@@ -1,5 +1,6 @@
 import Hero from '../components/Hero';
 import About from '../components/About';
+import ExperienceSection from '../components/ExperienceSection';
 import SkillsSection from '../components/SkillsSection';
 import ProjectsSection from '../components/ProjectsSection';
 import GitHubActivity from '../components/GitHubActivity';
@@ -13,6 +14,7 @@ export default function Home() {
     <main className="relative overflow-hidden">
       <Hero />
       <PageTransition><About /></PageTransition>
+      <PageTransition><ExperienceSection /></PageTransition>
       <PageTransition><SkillsSection /></PageTransition>
       <PageTransition><ProjectsSection /></PageTransition>
       <PageTransition><GitHubActivity /></PageTransition>

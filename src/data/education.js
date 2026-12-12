@@ -1,13 +1,13 @@
 export const educationTimeline = [
   {
     id: 1,
-    institution: 'Pursuing M.E. in Computer Science',
+    institution: 'Chitkara University',
     title: 'Master of Engineering — Computer Science',
-    year: 'Upcoming',
-    details: ['Research Assistant'],
+    year: '2026 – Present',
+    details: ['2nd Semester', 'Research Assistant'],
     more: [
-      'Planning to pursue advanced studies in Computer Science.',
-      'Will work as a Research Assistant alongside the program.',
+      'Currently in 2nd Semester of M.E. in Computer Science at Chitkara University.',
+      'Working as a Research Assistant at Chitkara University alongside the program.',
       'Focused on deepening expertise in software engineering and emerging technologies.',
     ],
     icon: '🔬',

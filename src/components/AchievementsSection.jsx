@@ -18,7 +18,7 @@ export default function AchievementsSection() {
     : learningItems.map((l) => ({ title: l.title, desc: l.desc, emoji: '📚' }));
 
   return (
-    <section id="achievements" className="min-h-screen mx-auto max-w-7xl px-6 py-20 lg:px-8 flex flex-col justify-center">
+    <section id="achievements" className="min-h-screen mx-auto max-w-7xl px-4 sm:px-6 py-20 lg:px-8 flex flex-col justify-center">
       <SectionTitle subtitle="Growth" title="Achievements & Learning" />
 
       {/* tabs */}
@@ -45,7 +45,7 @@ export default function AchievementsSection() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -8 }}
           transition={{ duration: 0.3 }}
-          className="grid gap-6 md:grid-cols-3"
+          className="grid gap-4 sm:grid-cols-2 md:grid-cols-3"
         >
           {items.map((item, i) => (
             <motion.div

@@ -22,7 +22,7 @@ export default function GitHubActivity() {
   const maxCount = Math.max(...languageUsage.map(([, v]) => v), 1);
 
   return (
-    <section id="github" className="min-h-screen mx-auto max-w-7xl px-6 py-20 lg:px-8 flex flex-col justify-center">
+    <section id="github" className="min-h-screen mx-auto max-w-7xl px-4 sm:px-6 py-20 lg:px-8 flex flex-col justify-center">
       <SectionTitle subtitle="GitHub" title="Activity & Insights" />
 
       <div className="space-y-8">
@@ -50,7 +50,7 @@ export default function GitHubActivity() {
                     <p className="text-sm text-slate-400">{profile.bio || 'Active contributor focused on engineering quality.'}</p>
                   </div>
                 </div>
-                <div className="grid gap-4 sm:grid-cols-4">
+                <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
                   {[
                     { value: profile.public_repos, label: 'Repos' },
                     { value: profile.followers,    label: 'Followers' },
